@@ -1,0 +1,9 @@
+{
+  "name": "MOTİVE MUSIC",
+  "short_name": "MOTİVE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "description": "MOTİVE MUSIC - siyah beyaz müzik uygulaması"
+}
